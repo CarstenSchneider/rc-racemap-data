@@ -1,0 +1,608 @@
+{
+	"club": {
+		"myrcmOrgId": "18244",
+		"hostId": "tsv-mariendorf",
+		"name": "TSV Mariendorf 1897 RCCR",
+		"website": "http://www.msv06-rccar.de/",
+		"location": "Berlin",
+		"lat": 52.410703,
+		"lng": 13.321052,
+		"venueName": "TSV Mariendorf 1897 RCCR",
+		"venueCity": "Berlin"
+	},
+	"events": [
+		{
+			"id": "tsv-mariendorf-rc-racing-2025-07-06-myrcm-event-88293",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "Tamiya Euro Cup",
+			"from": "2025-07-06",
+			"to": "2025-07-06",
+			"series": [
+				"Tamiya Euro Cup (TEC)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=88293&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=88293&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=88293&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 21,
+			"registrationDisplay": "21",
+			"note": null,
+			"classes": [
+				{
+					"name": "TEC Stock",
+					"entries": 5
+				},
+				{
+					"name": "TEC-Formel e",
+					"entries": 2
+				},
+				{
+					"name": "TEC M-Chassis",
+					"entries": 3
+				},
+				{
+					"name": "TEC Top Stock",
+					"entries": 4
+				},
+				{
+					"name": "TEC Euro-TW",
+					"entries": 1
+				},
+				{
+					"name": "TEC Gentleman",
+					"entries": 2
+				},
+				{
+					"name": "TEC Race-Truck",
+					"entries": 4
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2025-07-27-myrcm-event-89570",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "RCK Kleinserie",
+			"from": "2025-07-27",
+			"to": "2025-07-27",
+			"series": [
+				"RCK Kleinserie"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89570&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=89570&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89570&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": null,
+			"registrationDisplay": null,
+			"note": null,
+			"classes": [
+				"RCK Kleinserie VTA",
+				"RCK Kleinserie GT-Sport",
+				"RCK Kleinserie LMH",
+				"RCK Kleinserie Porsche Cup"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2025-08-17-myrcm-event-89966",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "RCK Challenge",
+			"from": "2025-08-17",
+			"to": "2025-08-17",
+			"series": [
+				"RCK Challenge"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89966&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=89966&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89966&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": null,
+			"registrationDisplay": null,
+			"note": null,
+			"classes": [
+				"FWD Challenge",
+				"Stock Challenge",
+				"GT Challenge"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2025-09-07-myrcm-event-89826",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "Berlin Touring Masters Lauf 7",
+			"from": "2025-09-07",
+			"to": "2025-09-07",
+			"series": [
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89826&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=89826&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89826&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 38,
+			"registrationDisplay": "38",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 7
+				},
+				{
+					"name": "BTM Rookie",
+					"entries": 6
+				},
+				{
+					"name": "BTM Formel 1",
+					"entries": 4
+				},
+				{
+					"name": "BTM FWD",
+					"entries": 5
+				},
+				{
+					"name": "BTM Fun 21,5",
+					"entries": 8
+				},
+				{
+					"name": "BTM ToniSport17.5",
+					"entries": 8
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2025-09-28-myrcm-event-89830",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "BTM Lauf 8 Finale",
+			"from": "2025-09-28",
+			"to": "2025-09-28",
+			"series": [
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89830&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=89830&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=89830&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 48,
+			"registrationDisplay": "48",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 6
+				},
+				{
+					"name": "BTM Formel 1",
+					"entries": 6
+				},
+				{
+					"name": "BTM FWD",
+					"entries": 8
+				},
+				{
+					"name": "BTM Rookie",
+					"entries": 7
+				},
+				{
+					"name": "BTM ToniSport17.5",
+					"entries": 10
+				},
+				{
+					"name": "BTM Fun 21,5",
+					"entries": 11
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2026-01-24-myrcm-event-92755",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "RCK Kleinserie",
+			"from": "2026-01-24",
+			"to": "2026-01-25",
+			"series": [
+				"RCK Kleinserie"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=92755&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=92755&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=92755&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": null,
+			"registrationDisplay": null,
+			"note": null,
+			"classes": [
+				"M-Chassis",
+				"GT-Sport",
+				"LMH",
+				"Porsche Cup",
+				"Saxo Go-Kart"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2026-04-05-myrcm-event-94105",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "Tamiya Euro Cup",
+			"from": "2026-04-05",
+			"to": "2026-04-05",
+			"series": [
+				"Tamiya Euro Cup (TEC)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94105&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=94105&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94105&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 37,
+			"registrationDisplay": "37",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "TEC-Formel e",
+					"entries": 4
+				},
+				{
+					"name": "TEC Stock",
+					"entries": 3
+				},
+				{
+					"name": "TEC M-Chassis",
+					"entries": 6
+				},
+				{
+					"name": "TEC Gentleman",
+					"entries": 4
+				},
+				{
+					"name": "TEC Top Stock",
+					"entries": 10
+				},
+				{
+					"name": "TEC Euro-TW",
+					"entries": 3
+				},
+				{
+					"name": "TEC Race-Truck",
+					"entries": 7
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2026-04-25-myrcm-event-94212",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "Berlin Touring Masters",
+			"from": "2026-04-25",
+			"to": "2026-04-26",
+			"series": [
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94212&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=94212&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94212&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 56,
+			"registrationDisplay": "56",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM Fun 21,5",
+					"entries": 12
+				},
+				{
+					"name": "BTM Rookie",
+					"entries": 6
+				},
+				{
+					"name": "BTM Formel 1",
+					"entries": 8
+				},
+				{
+					"name": "BTM ToniSport17.5",
+					"entries": 6
+				},
+				{
+					"name": "BTM FWD",
+					"entries": 8
+				},
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 16
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2026-05-09-myrcm-event-94887",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "Berlin Touring Masters + SK 5 Lauf",
+			"from": "2026-05-09",
+			"to": "2026-05-10",
+			"series": [
+				"Sportkreis (SK)",
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94887&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=94887&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94887&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 31,
+			"registrationDisplay": "31",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM Rookie",
+					"entries": 5
+				},
+				{
+					"name": "BTM Formel 1",
+					"entries": 6
+				},
+				{
+					"name": "BTM Fun 21,5",
+					"entries": 10
+				},
+				{
+					"name": "BTM FWD",
+					"entries": 3
+				},
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 5
+				},
+				{
+					"name": "BTM ToniSport17.5",
+					"entries": 2
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "tsv-mariendorf-rc-racing-2026-05-23-myrcm-event-92759",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 1897 RCCR",
+			"name": "12 Stunden von Berlin",
+			"from": "2026-05-23",
+			"to": "2026-05-24",
+			"series": [],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=92759&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=18244&pLa=en&dId%5BE%5D=92759&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=92759&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 11,
+			"registrationDisplay": "11/2",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				"LMH+GT3",
+				"LMH",
+				"GT3"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"importerVersion": "import-rck-v13-seed-first-venue-match",
+			"id": "tsv-mariendorf-rc-racing-2026-06-21-rck-kleinserie-ost-berlin",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 97 Berlin RCCR",
+			"venueStatus": "matched",
+			"name": "RCK Kleinserie Ost - Berlin",
+			"from": "2026-06-21",
+			"to": "2026-06-21",
+			"series": [
+				"RCK Kleinserie"
+			],
+			"source": "rck-kleinserie",
+			"sources": [
+				"rck-kleinserie"
+			],
+			"rckSeries": "kleinserie",
+			"url": "https://kleinserie.rck-solutions.de/indexnl.php?nl=202520270517KlSeO",
+			"detailUrl": "https://kleinserie.rck-solutions.de/indexgo.php",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationSource": "rck",
+			"registrationCount": 25,
+			"registrationDisplay": "25",
+			"comingSoon": false,
+			"note": null,
+			"rckGroup": "Ost",
+			"rckGroups": [
+				"Ost"
+			],
+			"rckLocation": "Berlin",
+			"organizerName": "TSV Mariendorf 97 Berlin RCCR",
+			"venueAddress": "Osdorferstr. 53, 12207 Berlin",
+			"venueCity": "Berlin",
+			"venuePostalCode": "12207",
+			"addressVerifiedFromPdf": true,
+			"classes": [
+				{
+					"name": "GT-Sport",
+					"entries": 4
+				},
+				{
+					"name": "Porsche Cup",
+					"entries": 15
+				},
+				{
+					"name": "LMH",
+					"entries": 2
+				},
+				{
+					"name": "M-Chassis",
+					"entries": 4
+				}
+			],
+			"documents": [
+				{
+					"type": "announcement",
+					"label": "Ausschreibung",
+					"sourceLabel": "Berlin Berlin symbol/auschreibung.png",
+					"fileName": "202520270517KlSeO20251005 1449.pdf",
+					"url": "https://kleinserie.rck-solutions.de/ausschreibung/202520270517KlSeO20251005%201449.pdf"
+				}
+			],
+			"venueWebsite": "https://tsvm-racing.de",
+			"firstSeen": "2026-06-09",
+			"lastSeen": "2026-06-14"
+		},
+		{
+			"importerVersion": "import-rck-v13-seed-first-venue-match",
+			"id": "tsv-mariendorf-rc-racing-2026-07-26-rck-kleinserie-ost-berlin",
+			"venueId": "tsv-mariendorf-rc-racing",
+			"venueName": "TSV Mariendorf 1897 RCCR",
+			"venueLocation": "Berlin",
+			"hostId": "tsv-mariendorf",
+			"hostName": "TSV Mariendorf 97 Berlin RCCR",
+			"venueStatus": "matched",
+			"name": "RCK Kleinserie Ost - Berlin",
+			"from": "2026-07-26",
+			"to": "2026-07-26",
+			"series": [
+				"RCK Kleinserie"
+			],
+			"source": "rck-kleinserie",
+			"sources": [
+				"rck-kleinserie"
+			],
+			"rckSeries": "kleinserie",
+			"url": "https://kleinserie.rck-solutions.de/indexnl.php?nl=202520270705KlSeO",
+			"detailUrl": "https://kleinserie.rck-solutions.de/indexgo.php",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationSource": "rck",
+			"registrationCount": 6,
+			"registrationDisplay": "6",
+			"comingSoon": false,
+			"note": null,
+			"rckGroup": "Ost",
+			"rckGroups": [
+				"Ost"
+			],
+			"rckLocation": "Berlin",
+			"organizerName": "TSV Mariendorf 97 Berlin RCCR",
+			"venueAddress": "Osdorferstr. 53, 12207 Berlin",
+			"venueCity": "Berlin",
+			"venuePostalCode": "12207",
+			"addressVerifiedFromPdf": true,
+			"classes": [
+				{
+					"name": "GT-Sport",
+					"entries": 0
+				},
+				{
+					"name": "Porsche Cup",
+					"entries": 4
+				},
+				{
+					"name": "LMH",
+					"entries": 1
+				},
+				{
+					"name": "M-Chassis",
+					"entries": 1
+				}
+			],
+			"documents": [
+				{
+					"type": "announcement",
+					"label": "Ausschreibung",
+					"sourceLabel": "Berlin Berlin symbol/auschreibung.png",
+					"fileName": "202520270705KlSeO20251005 1452.pdf",
+					"url": "https://kleinserie.rck-solutions.de/ausschreibung/202520270705KlSeO20251005%201452.pdf"
+				}
+			],
+			"venueWebsite": "https://tsvm-racing.de",
+			"firstSeen": "2026-06-09",
+			"lastSeen": "2026-06-14"
+		}
+	],
+	"generatedAt": "2026-07-09",
+	"source": "snapshot",
+	"counts": {
+		"total": 12
+	}
+}

@@ -1,0 +1,692 @@
+{
+	"club": {
+		"myrcmOrgId": "45925",
+		"hostId": "rc-speedracer-bernau",
+		"name": "RC Speedracer e.V.",
+		"website": "https://www.rcspeedracer.de/",
+		"location": "Bernau",
+		"lat": 52.6975418,
+		"lng": 13.6211917,
+		"venueName": "RC Speedracer e.V.",
+		"venueCity": "Bernau"
+	},
+	"events": [
+		{
+			"id": "rc-speedracer-bernau-2025-06-15-myrcm-event-87567",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "TAMICO Offroad Cup",
+			"from": "2025-06-15",
+			"to": "2025-06-15",
+			"series": [
+				"Tamico Offroad Cup"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=87567&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=87567&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=87567&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 21,
+			"registrationDisplay": "21",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "Wheelie",
+					"entries": 4
+				},
+				{
+					"name": "Truck",
+					"entries": 3
+				},
+				"BBX + Retro 2WD",
+				{
+					"name": "Fighter-Klasse",
+					"entries": 6
+				},
+				{
+					"name": "Retro 4WD",
+					"entries": 4
+				},
+				{
+					"name": "Retro 2WD",
+					"entries": 3
+				},
+				{
+					"name": "BBX",
+					"entries": 1
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-06-29-myrcm-event-85420",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "Berlin Touring Masters 2025 Lauf 4 + SK-Lauf",
+			"from": "2025-06-29",
+			"to": "2025-06-29",
+			"series": [
+				"Sportkreis (SK)",
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85420&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=85420&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85420&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 47,
+			"registrationDisplay": "47",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM FWD + EGTWFR",
+					"entries": 10
+				},
+				{
+					"name": "BTM Formel 1 + EGF1",
+					"entries": 6
+				},
+				{
+					"name": "BTM Fun 21,5 + EGTWFUN",
+					"entries": 12
+				},
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 9
+				},
+				{
+					"name": "EGTWSP",
+					"entries": 1
+				},
+				{
+					"name": "BTM Rookie",
+					"entries": 3
+				},
+				{
+					"name": "BTM ToniSport17.5 + EGTWHO",
+					"entries": 6
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-09"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-07-12-myrcm-event-85421",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Lauf / Tonisport Onroard Serie / Tamiya Euro Cup",
+			"from": "2025-07-12",
+			"to": "2025-07-13",
+			"series": [
+				"Sportkreis (SK)",
+				"Tamiya Euro Cup (TEC)",
+				"ToniSport Onroad Series (TOS)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85421&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=85421&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85421&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 23,
+			"registrationDisplay": "23",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "TEC Fighter-Kids",
+					"entries": 2
+				},
+				{
+					"name": "TEC Formel-E",
+					"entries": 2
+				},
+				{
+					"name": "TEC Race-Truck",
+					"entries": 3
+				},
+				{
+					"name": "TEC Stock",
+					"entries": 3
+				},
+				{
+					"name": "TEC Top Stock",
+					"entries": 3
+				},
+				{
+					"name": "TOS F1 + EGF1",
+					"entries": 4
+				},
+				{
+					"name": "TOS FWD 17.5 + EGTWFR",
+					"entries": 6
+				},
+				"TEC F1 TOS F1"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-07-19-myrcm-event-84581",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "Offene Deutsche Meisterschaft RC-Motorrad DMC",
+			"from": "2025-07-19",
+			"to": "2025-07-20",
+			"series": [],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=84581&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=84581&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=84581&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 12,
+			"registrationDisplay": "12",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "VMOT",
+					"entries": 4
+				},
+				{
+					"name": "EMOTST",
+					"entries": 5
+				},
+				{
+					"name": "EMOTMO",
+					"entries": 3
+				},
+				"Elektro Bike"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-08-03-myrcm-event-88104",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Lauf - Warmup EG8GT, EG8GT3 und VG8GT",
+			"from": "2025-08-03",
+			"to": "2025-08-03",
+			"series": [
+				"Sportkreis (SK)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=88104&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=88104&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=88104&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 8,
+			"registrationDisplay": "8",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "EG8GT3",
+					"entries": 7
+				},
+				{
+					"name": "EG8GT",
+					"entries": 1
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-08-30-myrcm-event-85423",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "Deutsche Meisterschaft EG8GT3 und Deutschlandcup EG8GT, VG8GT",
+			"from": "2025-08-30",
+			"to": "2025-08-31",
+			"series": [],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85423&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=85423&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85423&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 25,
+			"registrationDisplay": "25",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "EG8GT3",
+					"entries": 15
+				},
+				{
+					"name": "EG8GT",
+					"entries": 7
+				},
+				{
+					"name": "VG8GT",
+					"entries": 3
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2025-09-14-myrcm-event-85422",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Lauf Sportkreis Ost und Tonisport Onroard Serie",
+			"from": "2025-09-14",
+			"to": "2025-09-14",
+			"series": [
+				"Sportkreis (SK)",
+				"ToniSport Onroad Series (TOS)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85422&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=85422&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=85422&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 24,
+			"registrationDisplay": "24",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "TOS Fun 21,5 + EGTWFUN",
+					"entries": 1
+				},
+				{
+					"name": "TOS FWD 17.5 + EGTWFR",
+					"entries": 8
+				},
+				{
+					"name": "TOS Stock 13.5 + EGTWSP",
+					"entries": 7
+				},
+				{
+					"name": "TOS F1 + EGF1",
+					"entries": 2
+				},
+				{
+					"name": "TOS Modified + EGTWMO",
+					"entries": 1
+				},
+				{
+					"name": "EG8e",
+					"entries": 5
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-05-30-myrcm-event-94210",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Lauf Ost + Berlin Touring Masters Lauf 3",
+			"from": "2026-05-30",
+			"to": "2026-05-31",
+			"series": [
+				"Sportkreis (SK)",
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94210&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=94210&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94210&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 43,
+			"registrationDisplay": "43",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM Rookie",
+					"entries": 7
+				},
+				{
+					"name": "BTM ToniSport17.5 + EGTWHO",
+					"entries": 3
+				},
+				{
+					"name": "BTM Fun 21,5 + EGTWFUN",
+					"entries": 10
+				},
+				{
+					"name": "BTM FWD + EGTWFR",
+					"entries": 7
+				},
+				{
+					"name": "BTM Formel 1 + EGF1",
+					"entries": 4
+				},
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 12
+				},
+				"EGTWSP",
+				"EGTWMO"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-09"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-06-13-myrcm-event-94649",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Lauf Ost + Berlin Touring Masters Lauf 4",
+			"from": "2026-06-13",
+			"to": "2026-06-14",
+			"series": [
+				"Sportkreis (SK)",
+				"Berlin Touring Masters (BTM)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94649&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=94649&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94649&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "closed",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 49,
+			"registrationDisplay": "49",
+			"note": "Nennung geschlossen.",
+			"classes": [
+				{
+					"name": "BTM Rookie",
+					"entries": 8
+				},
+				{
+					"name": "BTM Fun 21,5 + EGTWFUN",
+					"entries": 8
+				},
+				{
+					"name": "BTM LMH 21,5",
+					"entries": 7
+				},
+				{
+					"name": "BTM FWD + EGTWFR",
+					"entries": 10
+				},
+				{
+					"name": "BTM ToniSport17.5 + EGTWHO",
+					"entries": 9
+				},
+				{
+					"name": "BTM Formel 1 + EGF1",
+					"entries": 5
+				},
+				{
+					"name": "EGTWMO",
+					"entries": 2
+				}
+			],
+			"documents": [],
+			"firstSeen": "2026-06-09"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-06-20-myrcm-event-91316",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "Ostmasters",
+			"from": "2026-06-20",
+			"to": "2026-06-21",
+			"series": [
+				"Ostmasters"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=91316&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=91316&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=91316&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 17,
+			"registrationDisplay": "17",
+			"note": null,
+			"classes": [
+				{
+					"name": "VG5F1",
+					"entries": 1
+				},
+				{
+					"name": "VG5TW",
+					"entries": 8
+				},
+				{
+					"name": "VG5SP",
+					"entries": 8
+				}
+			],
+			"documents": [
+				{
+					"type": "rules",
+					"label": "Reglement",
+					"sourceLabel": null,
+					"fileName": "Reglement Ostmasters 2026.pdf",
+					"url": "https://www.myrcm.ch/myrcm/main?hId=doc&token=01A91664-217D-4918-A2AA-06B20E2CD58C"
+				},
+				{
+					"type": "document",
+					"label": "PDF",
+					"sourceLabel": null,
+					"fileName": "20.-21.06.2026 Ostmasters+ SK-Lauf.pdf",
+					"url": "https://www.myrcm.ch/myrcm/main?hId=doc&token=3AD0CD13-AFC3-4F0E-9FA4-3B57662F53FE"
+				}
+			],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-06-27-myrcm-event-94651",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "Tamico Offroad Cup + SK-Lauf ORE2WD ST",
+			"from": "2026-06-27",
+			"to": "2026-06-28",
+			"series": [
+				"Sportkreis (SK)",
+				"Tamico Offroad Cup"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94651&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=94651&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94651&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "open",
+			"registrationOpens": null,
+			"registrationRequiresLogin": false,
+			"registrationCount": 12,
+			"registrationDisplay": "12",
+			"note": null,
+			"classes": [
+				"BBX",
+				{
+					"name": "Fighter-Klasse",
+					"entries": 6
+				},
+				{
+					"name": "Retro 2WD",
+					"entries": 1
+				},
+				{
+					"name": "Retro 4WD",
+					"entries": 2
+				},
+				"Truck",
+				{
+					"name": "Wheelie",
+					"entries": 1
+				},
+				{
+					"name": "ORE 2WD ST",
+					"entries": 2
+				}
+			],
+			"documents": [
+				{
+					"type": "document",
+					"label": "PDF",
+					"sourceLabel": null,
+					"fileName": "27.-28.06.2026 Tamico Offroad.pdf",
+					"url": "https://www.myrcm.ch/myrcm/main?hId=doc&token=9EB353D5-00B9-4C42-928F-557ED7971ABA"
+				}
+			],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-07-11-myrcm-event-98164",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "TOS + SK-Lauf Ost",
+			"from": "2026-07-11",
+			"to": "2026-07-12",
+			"series": [
+				"Sportkreis (SK)",
+				"ToniSport Onroad Series (TOS)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=98164&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=98164&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=98164&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "upcoming",
+			"registrationOpens": "2026-06-22",
+			"registrationRequiresLogin": false,
+			"registrationCount": 0,
+			"registrationDisplay": "0/0",
+			"note": "Nennung ab 22.06.2026",
+			"classes": [
+				"EG8GT",
+				"EGTWSP",
+				"EMOTST",
+				"TOS F1 + EGF1",
+				"TOS Fun 21,5 + EGTWFUN",
+				"TOS FWD 17.5 + EGTWFR",
+				"TOS Modified + EGTWMO",
+				"TOS Stock 17,5 + EGTWHO"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-09"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-08-29-myrcm-event-94653",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "SK-Ost ORE 1:10 + 1:8",
+			"from": "2026-08-29",
+			"to": "2026-08-30",
+			"series": [
+				"Sportkreis (SK)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94653&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=94653&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=94653&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "upcoming",
+			"registrationOpens": "2026-08-03",
+			"registrationRequiresLogin": false,
+			"registrationCount": 0,
+			"registrationDisplay": "0",
+			"note": "Nennung ab 03.08.2026",
+			"classes": [
+				"ORE2WD",
+				"ORE2WDST",
+				"ORE4WD",
+				"ORE4WDST",
+				"ORETR2",
+				"OR8",
+				"ORE8",
+				"ORET",
+				"ORT"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-08"
+		},
+		{
+			"id": "rc-speedracer-bernau-2026-09-05-myrcm-event-98162",
+			"venueId": "rc-speedracer-bernau",
+			"venueName": "RC Speedracer e.V.",
+			"venueLocation": "Bernau",
+			"hostId": "rc-speedracer-bernau",
+			"hostName": "RC Speedracer e.V.",
+			"name": "TOS + SK-Lauf Ost",
+			"from": "2026-09-05",
+			"to": "2026-09-06",
+			"series": [
+				"Sportkreis (SK)",
+				"ToniSport Onroad Series (TOS)"
+			],
+			"source": "myrcm",
+			"url": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=98162&pLa=en",
+			"detailUrl": "https://www.myrcm.ch/myrcm/main?dId%5BO%5D=45925&pLa=en&dId%5BE%5D=98162&tId=E&hId%5B1%5D=org",
+			"registrationListUrl": "https://www.myrcm.ch/myrcm/main?hId%5B1%5D=bkg&dId%5BE%5D=98162&dLt=reg&pLa=en&lType=rList",
+			"registrationStatus": "upcoming",
+			"registrationOpens": "2026-08-10",
+			"registrationRequiresLogin": false,
+			"registrationCount": 0,
+			"registrationDisplay": "0/0",
+			"note": "Nennung ab 10.08.2026",
+			"classes": [
+				"TOS Modified + EGTWMO",
+				"EGTWSP",
+				"TOS F1 + EGF1",
+				"TOS Stock 17,5 + EGTWHO",
+				"TOS FWD 17.5 + EGTWFR",
+				"TOS Fun 21,5 + EGTWFUN",
+				"EG8GT",
+				"EMOTST"
+			],
+			"documents": [],
+			"firstSeen": "2026-06-09"
+		}
+	],
+	"generatedAt": "2026-07-09",
+	"source": "snapshot",
+	"counts": {
+		"total": 14
+	}
+}
